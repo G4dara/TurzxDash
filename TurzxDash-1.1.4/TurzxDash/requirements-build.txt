@@ -1,3 +1,0 @@
--r requirements.txt
--r requirements-sensors.txt
-pyinstaller>=6.6

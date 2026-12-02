@@ -1,7 +1,0 @@
-pyserial>=3.5
-Pillow>=10.0
-numpy>=1.24
-psutil>=5.9
-mss>=9.0
-opencv-python-headless>=4.8
-pystray>=0.19
