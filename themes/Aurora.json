@@ -1,0 +1,11 @@
+{
+  "name": "Aurora",
+  "font": "Segoe UI",
+  "accent": "#69F0AE",
+  "accent2": "#40C4FF",
+  "card": [6, 20, 28, 140],
+  "card_border": [105, 240, 174, 60],
+  "card_radius": 16,
+  "style": "ring",
+  "glass_blur": 8
+}
